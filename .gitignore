@@ -1,0 +1,19 @@
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables & secrets
+.env
+
+# Local databases & test caches
+database/*.db-journal
+.pytest_cache/
+.streamlit/secrets.toml
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/

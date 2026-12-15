@@ -1,0 +1,15 @@
+campaign_id,product_id,customer_segment,location,discount_percentage,campaign_date,conversions,revenue
+CMP_001,PROD_001,High-Value,Bengaluru,15.0,2026-10-12,84,107100.0
+CMP_002,PROD_004,Loyal,Mumbai,10.0,2026-10-20,62,72484.0
+CMP_003,PROD_007,Loyal,Delhi,15.0,2026-10-28,55,60728.0
+CMP_004,PROD_011,Discount-Sensitive,Hyderabad,15.0,2026-11-02,78,43028.0
+CMP_005,PROD_016,High-Value,Mumbai,15.0,2026-11-08,96,48878.0
+CMP_006,PROD_018,Loyal,Bengaluru,10.0,2026-11-14,44,47480.0
+CMP_007,PROD_022,High-Value,Pune,10.0,2026-11-19,36,87447.0
+CMP_008,PROD_023,Discount-Sensitive,Pune,20.0,2026-11-24,91,32687.0
+CMP_009,PROD_003,Discount-Sensitive,Bengaluru,20.0,2026-11-29,49,35240.0
+CMP_010,PROD_006,Discount-Sensitive,Delhi,25.0,2026-12-01,67,40149.0
+CMP_011,PROD_014,New,Hyderabad,10.0,2026-12-04,39,35064.0
+CMP_012,PROD_017,Discount-Sensitive,Mumbai,20.0,2026-12-06,58,25473.0
+CMP_013,PROD_021,New,Pune,20.0,2026-12-09,52,33238.0
+CMP_014,PROD_013,Loyal,Delhi,15.0,2026-12-11,41,66179.0

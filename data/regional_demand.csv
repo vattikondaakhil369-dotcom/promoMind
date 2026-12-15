@@ -1,0 +1,26 @@
+location,category,demand_index,seasonal_factor,trend_direction
+Bengaluru,Electronics,1.42,1.15,Increasing
+Bengaluru,Sports & Fitness,1.18,1.05,Increasing
+Bengaluru,Apparel,0.96,1.0,Stable
+Bengaluru,Home & Kitchen,1.1,1.05,Increasing
+Bengaluru,Beauty & Personal Care,1.08,1.02,Stable
+Mumbai,Beauty & Personal Care,1.38,1.18,Increasing
+Mumbai,Apparel,1.28,1.12,Increasing
+Mumbai,Electronics,1.22,1.08,Increasing
+Mumbai,Home & Kitchen,1.05,1.0,Stable
+Mumbai,Sports & Fitness,1.02,1.0,Stable
+Delhi,Apparel,1.35,1.2,Increasing
+Delhi,Home & Kitchen,1.24,1.1,Increasing
+Delhi,Electronics,1.06,1.0,Stable
+Delhi,Beauty & Personal Care,1.12,1.05,Stable
+Delhi,Sports & Fitness,0.88,0.95,Decreasing
+Hyderabad,Electronics,1.26,1.1,Increasing
+Hyderabad,Home & Kitchen,1.18,1.05,Increasing
+Hyderabad,Sports & Fitness,1.15,1.05,Stable
+Hyderabad,Apparel,0.92,0.98,Stable
+Hyderabad,Beauty & Personal Care,0.95,0.98,Stable
+Pune,Sports & Fitness,1.34,1.15,Increasing
+Pune,Electronics,1.1,1.02,Stable
+Pune,Apparel,1.04,1.0,Stable
+Pune,Home & Kitchen,0.94,0.96,Decreasing
+Pune,Beauty & Personal Care,1.0,1.0,Stable

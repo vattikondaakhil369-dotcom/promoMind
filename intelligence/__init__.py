@@ -1,0 +1,1 @@
+"""PromoMind AI intelligence package."""
